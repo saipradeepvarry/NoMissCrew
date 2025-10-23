@@ -64,7 +64,7 @@ Gathering feedback and refining the system based on user experience.
 
 ## 🧑‍💻 Team Members – *NoMissCrew*  
 - Pradeep  
-- Soni  
+- Sowndarya
 - Lavanya  
 - Thakishtha  
 - Chikitha  
@@ -94,3 +94,4 @@ Gathering feedback and refining the system based on user experience.
 > — *Made with ❤️ by Team NoMissCrew*  
 
 ---
+
